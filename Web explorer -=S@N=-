@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=devise-width">
+        <title>Explore the Web</title>
+</head>
+</html>
+
+<h1>Explore the Web</h1>
+<p>Here are some cool websites on the internet. Click any link to visit!</p>
+
+<h2>Learn Something New</h2>
+<p>Visit <a href="https://www.mathsisfun.com/games/chess.html">chess</a> - a classic fun game to challenge the mind and your oppenent.</p>
+<p>Discover another game called Snake <a href="https://snake-game.io">Snake</a> - One og the most original games in the computer to ever exist</p>
+
+<h2>Explore Space</h2>
+<p>Discover what lies beyond our home <a href="https://science.nasa.gov/eyes/">Nasa's eyes</a> - Track everything beyond space and time itself.</p>
+<p>Explore the mystery of black holes <a herf="https://science.nasa.gov/universe/black-holes/">Nasa's Black hole Basics</a>.</p>
+
+<h2>Explore Our Home</h2>
+<p>Check out our earth in 3D where you can see what surrounds our earth <a href="https://science.nasa.gov/earth/facts/">Nasa's eyes on Earth</a> - an app which allows you to see what's happening directly around Earth.</p>
+<p>Discover nature and wildlife <a href="https://www.nationalgeographic.com">National Geographic</a>.</p>
+
+</body>
+</html>
